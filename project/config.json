@@ -23,5 +23,5 @@
   "start": "npm run dev -- --port 5379 --strictPort",
   "local_url": "http://localhost:5379",
   "live_url": "https://clear-the-clutter-ten.vercel.app",
-  "repo_url": "https://github.com/Georgefifth/clear-the-clutter"
+  "repo_url": "https://github.com/Georgefifth/clear-the-clutter/"
 }

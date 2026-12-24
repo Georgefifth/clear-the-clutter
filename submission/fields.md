@@ -55,7 +55,7 @@ HTML, CSS, JavaScript, Vite, Lucide, Playwright, Remotion
 ## Try it out
 
 - [Open the lesson](https://clear-the-clutter-ten.vercel.app)
-- [Explore the source code](https://github.com/Georgefifth/clear-the-clutter)
+- [Explore the source code](https://github.com/Georgefifth/clear-the-clutter/)
 
 ## Video
 
