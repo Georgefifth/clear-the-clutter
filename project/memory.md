@@ -5,3 +5,5 @@ The participant confirmed eligibility, registration and conditional continuation
 See evidence/classroom for the scope of the validation. No participants, clinical scoring or learning outcome measurements. Devpost shell requests returned 403. Intake used official pages in the browser. OpenCode vision selection failed, so use direct screenshot review and fresh independent evaluators. Mobbin references are private design inputs.
 
 Run python3 scripts/gate.py with the stage from STATE.md.
+
+The selected application is the B comparison at 495a7fa with follow-up refinements. Private origin was initialized at Georgefifth/clear-the-clutter. The free production alias is https://clear-the-clutter-ten.vercel.app. Publish only the contents of dist using the linked directory /tmp/neuroquest-publish/clear-the-clutter. Port 5173 was busy, so the local config uses 5379. The authorized review fallback uses the image-tested Alibaba Qwen models. Stage 3 comparison evidence lives in evidence/slice. No human comprehension test was conducted.

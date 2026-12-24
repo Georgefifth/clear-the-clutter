@@ -1,0 +1,127 @@
+{
+  "url": "https://clear-the-clutter-ten.vercel.app",
+  "at": "2026-12-24T16:03:23.719Z",
+  "viewports": {
+    "desktop": {
+      "loadMs": 2434,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Clear the Clutter · Visual crowding",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1440,
+      "totalChars": 162,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0,
+      "lowContrastShare": 0,
+      "upperShare": 0.1048951048951049,
+      "families": [
+        [
+          "Figtree",
+          113
+        ],
+        [
+          "Bricolage Grotesque",
+          45
+        ],
+        [
+          "Arial",
+          4
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 6,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 33,
+      "controlsTotal": 6,
+      "controlsInFold": 6
+    },
+    "laptop": {
+      "loadMs": 2377,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Clear the Clutter · Visual crowding",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 1366,
+      "totalChars": 162,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0,
+      "lowContrastShare": 0,
+      "upperShare": 0.1048951048951049,
+      "families": [
+        [
+          "Figtree",
+          113
+        ],
+        [
+          "Bricolage Grotesque",
+          45
+        ],
+        [
+          "Arial",
+          4
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 6,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 33,
+      "controlsTotal": 6,
+      "controlsInFold": 6
+    },
+    "mobile": {
+      "loadMs": 2165,
+      "consoleErrors": [],
+      "badRequests": [],
+      "title": "Clear the Clutter · Visual crowding",
+      "lang": "en",
+      "h1": 1,
+      "overflowX": false,
+      "scrollWidth": 390,
+      "totalChars": 157,
+      "small12Share": 0,
+      "small14Share": 0,
+      "monoShare": 0,
+      "lowContrastShare": 0,
+      "upperShare": 0.10144927536231885,
+      "families": [
+        [
+          "Figtree",
+          108
+        ],
+        [
+          "Bricolage Grotesque",
+          45
+        ],
+        [
+          "Arial",
+          4
+        ]
+      ],
+      "jargonCount": 0,
+      "jargonSamples": [],
+      "worstContrast": [],
+      "interactiveCount": 6,
+      "smallTargets": 0,
+      "unnamedInteractive": 0,
+      "imgsNoAlt": 0,
+      "wordsAboveFold": 32,
+      "controlsTotal": 6,
+      "controlsInFold": 6
+    }
+  },
+  "findings": []
+}

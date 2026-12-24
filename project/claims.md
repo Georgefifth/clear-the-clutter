@@ -8,3 +8,8 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 
 | Claim (exactly as written in public copy) | Evidence | Kind |
 |---|---|---|
+| 16 viewport widths | test "$(grep -c 'px passed' evidence/slice/live-geometry.txt)" = 16 | cmd |
+| Node.js 22.22 | node -v | cmd |
+| The R stays in place | evidence/eval/slice-r1/flow.log | file |
+| Live comparison | https://clear-the-clutter-ten.vercel.app | url |
+| The classroom comparison preserves wide spacing | evidence/ux-benchmark/retest.txt | file |

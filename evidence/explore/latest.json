@@ -1,0 +1,264 @@
+{
+  "url": "https://clear-the-clutter-ten.vercel.app",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-24T16:04:03.604Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Medium"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 5,
+          "label": "button:Reset"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors Space"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 6,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 14,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 16,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 17,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 20,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Medium"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 5,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 6,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 9,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 5,
+          "label": "button:Reset"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 5,
+          "label": "button:Reset"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 14,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Close"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Medium"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 20,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:Close explanation"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"https://clear-the-clutter-ten.vercel.app\" --seed 42 --steps 20 --out \"evidence/explore\""
+}
