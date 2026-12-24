@@ -1,0 +1,32 @@
+{
+  "fps": 24,
+  "frames": 1320,
+  "estimatedWpm": 146,
+  "beats": [
+    {
+      "from": 0,
+      "frames": 168,
+      "kind": "slide"
+    },
+    {
+      "from": 168,
+      "frames": 720,
+      "kind": "live"
+    },
+    {
+      "from": 888,
+      "frames": 264,
+      "kind": "slide"
+    },
+    {
+      "from": 1152,
+      "frames": 96,
+      "kind": "live"
+    },
+    {
+      "from": 1248,
+      "frames": 72,
+      "kind": "title"
+    }
+  ]
+}

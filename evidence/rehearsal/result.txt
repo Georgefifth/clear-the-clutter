@@ -1,0 +1,4 @@
+Cold navigation through font readiness, ms 192 hosts [ 'clear-the-clutter-ten.vercel.app' ]
+First isolated result from cold navigation, ms 211
+Rehearsal saved /home/yap/Hack/neuroquest/evidence/rehearsal/page@addb41121ec0a2773a5085a36cfb4a13.webm
+Touch reveal, restore and reset passed

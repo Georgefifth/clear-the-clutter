@@ -1,0 +1,16 @@
+320 px passed
+360 px passed
+375 px passed
+390 px passed
+414 px passed
+540 px passed
+580 px passed
+640 px passed
+681 px passed
+720 px passed
+820 px passed
+821 px passed
+940 px passed
+1080 px passed
+1366 px passed
+1920 px passed

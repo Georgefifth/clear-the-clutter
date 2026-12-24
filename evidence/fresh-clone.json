@@ -1,0 +1,12 @@
+{
+  "status": "ok",
+  "commit": "1a9d2e3051c962d3ccab880b86148a1cf1808e0c",
+  "source": "https://github.com/Georgefifth/clear-the-clutter",
+  "steps": [
+    "install: ok",
+    "build: ok",
+    "start: ok (http://localhost:5379 answers 200)",
+    "probe: ok"
+  ],
+  "at": "2026-12-24T16:09:46+00:00"
+}

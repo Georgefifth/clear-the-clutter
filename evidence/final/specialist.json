@@ -1,0 +1,36 @@
+{
+  "function": {
+    "verdict": "PASS",
+    "evidence": [
+      "evidence/rehearsal/result.txt confirms 'Touch reveal, restore and reset passed'",
+      "evidence/slice/live-geometry.txt shows all 16 viewport widths (320px\u20131920px) passed",
+      "evidence/ux-benchmark/retest.txt verifies 'Same target x, both neighbors absent during hold, wide positions restored' with CSS coordinates showing target at x=820.90625 in both close and wide states",
+      "src/main.js shows target element #target retains position while .neighbor elements are toggled via field.classList.toggle('isolated')",
+      "index.html structure confirms single target element with fixed coordinates"
+    ]
+  },
+  "first_use": {
+    "verdict": "PASS",
+    "evidence": [
+      "evidence/rehearsal/result.txt shows 'Cold navigation through font readiness, ms 192' and 'First isolated result from cold navigation, ms 211' \u2014 sub-second cold start",
+      "README states 'No accounts, remote inference or datasets are required' \u2014 confirmed by index.html showing only local CSS/JS imports",
+      "src/main.js shows zero external API calls or authentication flows",
+      "Space key and button both trigger toggle immediately per main.js keydown handler",
+      "Page loads with visible fixation mark and letter group without user action"
+    ]
+  },
+  "claims": {
+    "verdict": "PASS",
+    "evidence": [
+      "Claim 'The R stays in place' \u2014 supported by retest.txt showing identical target x coordinate (820.90625) in close and wide spacing states",
+      "Claim 'No accounts, remote inference or datasets' \u2014 verified by static HTML/CSS/JS architecture with no fetch calls in main.js",
+      "Claim 'Classroom learning outcomes remain unmeasured' \u2014 honest limitation explicitly stated in README",
+      "Claim 'collects no answers and estimates no visual threshold' \u2014 confirmed by absence of data collection code",
+      "Scientific claims (Bouma 1970, Pelli & Tillman 2008, Whitney & Levi 2011) properly cited in project/sources.md",
+      "Weakness: README claim about lecturer covering letters by hand 'still broadcasts the full image' is anecdotal and untested",
+      "Weakness: 'Recognizing a repeated R from memory is possible' mentioned but not measured or validated",
+      "Weakness: No accessibility testing evidence beyond aria-labels in HTML",
+      "Scoped appropriately: dialog explicitly states 'This demonstration gives no individual score'"
+    ]
+  }
+}

@@ -13,3 +13,9 @@ Kind is one of: `cmd` (command that must exit 0), `file` (path that must exist),
 | The R stays in place | evidence/eval/slice-r1/flow.log | file |
 | Live comparison | https://clear-the-clutter-ten.vercel.app | url |
 | The classroom comparison preserves wide spacing | evidence/ux-benchmark/retest.txt | file |
+| Shared projection leaves hand masking local | evidence/classroom/comparison.md | file |
+| Only the outside letters move or disappear | evidence/final/geometry.txt | file |
+| The lesson collects no student responses | src/main.js | file |
+| Nearby shapes can interfere with peripheral letter recognition | project/sources.md | file |
+| Viewing distance may affect what the audience sees | project/sources.md | file |
+| Source of the browser walkthrough | demo/scenes.cjs | file |

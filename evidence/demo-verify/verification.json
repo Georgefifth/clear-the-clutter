@@ -1,0 +1,130 @@
+{
+  "ok": true,
+  "attempt": 1,
+  "maxAttempts": 2,
+  "exhaustedRetries": false,
+  "video": "/home/yap/Hack/neuroquest/submission/assets/demo.mp4",
+  "durationSec": 55.019,
+  "sizeBytes": 4502458,
+  "bitRate": 654676,
+  "videoStream": {
+    "codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1"
+  },
+  "audioStream": {
+    "codec": "aac"
+  },
+  "decodeClean": true,
+  "decodeErrors": null,
+  "loudness": {
+    "integratedLufs": -17.84,
+    "truePeakDbTp": -2.99,
+    "lra": 3.6
+  },
+  "silenceFinal": {
+    "count": 0,
+    "maxSec": 0,
+    "gaps": []
+  },
+  "silenceVoiceOnly": {
+    "count": 0,
+    "maxSec": 0,
+    "gaps": []
+  },
+  "checks": [
+    {
+      "name": "streams_and_resolution",
+      "status": "PASS",
+      "observed": "1920x1080, dur=55.0s",
+      "threshold": "video+audio, width>=1280, dur>1s"
+    },
+    {
+      "name": "decode_clean",
+      "status": "PASS",
+      "observed": "clean",
+      "threshold": "0 decode errors"
+    },
+    {
+      "name": "voice_silence_gap",
+      "status": "PASS",
+      "observed": "0s (0 gaps)",
+      "threshold": "PASS<=1.5s, hard FAIL>3.0s"
+    },
+    {
+      "name": "loudness_lufs",
+      "status": "PASS",
+      "observed": "-17.84 LUFS, peak -2.99 dBTP",
+      "threshold": "target -16 +-2.5 LUFS, peak <=0 dBTP"
+    },
+    {
+      "name": "product_first_entry",
+      "status": "PASS",
+      "observed": "7s",
+      "threshold": "<= 45.0s before live UI"
+    },
+    {
+      "name": "live_product_ratio",
+      "status": "PASS",
+      "observed": "61.8%",
+      "threshold": ">= 50% target (FAIL < 42%)"
+    },
+    {
+      "name": "narration_wpm",
+      "status": "PASS",
+      "observed": "146 WPM",
+      "threshold": "target 135-175 WPM (FAIL <115 or >195)"
+    },
+    {
+      "name": "spotlight_bounds",
+      "status": "PASS",
+      "observed": "all in bounds",
+      "threshold": "all rects within [0..100]%"
+    },
+    {
+      "name": "srt_sidecar",
+      "status": "PASS",
+      "observed": "19 cues",
+      "threshold": ">= 1 subtitle cue"
+    }
+  ],
+  "failedCount": 0,
+  "warnCount": 0,
+  "contactSheet24": "/home/yap/Hack/neuroquest/evidence/demo-verify/contact-24.jpg",
+  "contactSheet": "/home/yap/Hack/neuroquest/evidence/demo-verify/contact.jpg",
+  "frames": [
+    {
+      "timeSec": 1.15,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f01-1.1s.png"
+    },
+    {
+      "timeSec": 5.73,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f02-5.7s.png"
+    },
+    {
+      "timeSec": 17.19,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f03-17.2s.png"
+    },
+    {
+      "timeSec": 24.07,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f04-24.1s.png"
+    },
+    {
+      "timeSec": 35.53,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f05-35.5s.png"
+    },
+    {
+      "timeSec": 44.7,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f06-44.7s.png"
+    },
+    {
+      "timeSec": 49.29,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f07-49.3s.png"
+    },
+    {
+      "timeSec": 53.87,
+      "file": "/home/yap/Hack/neuroquest/evidence/demo-verify/frames/f08-53.9s.png"
+    }
+  ]
+}

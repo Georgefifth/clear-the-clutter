@@ -1,0 +1,67 @@
+Wide
+Clear the Clutter
+The science
+Keep looking at the blue plus
+
+The middle letter stayed put. Does the gap make a difference?
+
++
+H
+R
+K
+Hide neighbors
+Space
+Spacing
+Close
+Medium
+Wide
+Reset
+---
+Hide neighbors
+Clear the Clutter
+The science
+Keep looking at the blue plus
+
+The outside letters disappeared. The R stayed in place.
+
++
+R
+Show neighbors
+Space
+Spacing
+Close
+Medium
+Wide
+Reset
+---
+Show neighbors
+Clear the Clutter
+The science
+Keep looking at the blue plus
+
+The outside letters are back. Can you still read the middle one?
+
++
+H
+R
+K
+Hide neighbors
+Space
+Spacing
+Close
+Medium
+Wide
+Reset
+---
+The science
+Visual crowding
+
+When you look at the plus, the letters fall in your peripheral vision. You may see all three shapes but struggle to tell which features belong to the middle letter. This is called visual crowding.
+
+Hiding the outside letters or moving them farther apart can make the same R easier to recognize.
+
+You might see no difference. Where you look, your distance from the screen and the size of the display all matter. This demonstration gives no individual score.
+
+Further reading
+Pelli & Tillman on crowding
+JoVE classroom experiment
