@@ -2,7 +2,7 @@
 
 - hackathon: neuroquest
 - url: https://neuro-quest.devpost.com/
-- stage: 2
+- stage: 3
 - status: in_progress
 - human_confirmed_eligible: yes
 - human_approved_idea: yes
@@ -16,5 +16,7 @@
 User authorized progression through Stage 7 conditional on the classroom comparison. Supported by independent review. Approval flags for the idea, slice and demo represent delegated decisions under that instruction. Final submission remains with the entrant.
 
 ## Log
+
+- Stage 2 passed via gate.py 2.
 
 - Stage 1 passed via gate.py 1.
