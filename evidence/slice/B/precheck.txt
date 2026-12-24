@@ -1,0 +1,7 @@
+[ok] code_lint (1 warn)
+[ok] ui_lint
+[ok] quality: npm run lint
+[ok] build: npm run build
+[ok] test: npm test
+
+PRECHECK OK

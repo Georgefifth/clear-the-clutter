@@ -67,7 +67,7 @@ h1, h2, h3 { font-family: var(--font-display); margin: 0; letter-spacing: -.045e
 h1 { font-size: clamp(34px, 5vw, 48px); line-height: 1.08; text-align: center; text-wrap: balance; }
 h1 span { color: var(--accent-primary); white-space: nowrap; }
 p { color: var(--text-muted); }
-main p { text-align: center; margin: var(--space-3) auto var(--space-5); text-wrap: balance; }
+main p { min-height: 1.45em; text-align: center; margin: var(--space-3) auto var(--space-5); text-wrap: balance; }
 
 .field {
   --gap: 7.6%;
@@ -129,7 +129,6 @@ dialog {
   padding: var(--space-6);
   overscroll-behavior: contain;
 }
-dialog::backdrop { background: #191b2480; }
 form { float: right; }
 form button { padding: 0; }
 a { min-height: 44px; color: var(--accent-primary); text-underline-offset: 4px; }
@@ -145,7 +144,7 @@ a { min-height: 44px; color: var(--accent-primary); text-underline-offset: 4px; 
   .field[data-spacing="medium"] { --gap: 14%; }
 }
 
-@media (max-width: 580px) {
+@media (max-width: 680px) {
   .brand { font-size: 19px; gap: 6px; }
   .brand svg { width: 26px; }
   #science { font-size: 14px; padding-inline: 10px; gap: 6px; }
@@ -157,6 +156,11 @@ a { min-height: 44px; color: var(--accent-primary); text-underline-offset: 4px; 
 }
 
 @media (max-width: 370px) {
+  main p { min-height: 4.35em; }
   .spacing { flex-direction: column; }
   #science svg { display: none; }
 }
+
+/* Keep the peripheral letters out of view while the class reads. */
+body:has(dialog[open]) :is(header, main) { visibility: hidden; }
+dialog::backdrop { background: #e9e8e0; }

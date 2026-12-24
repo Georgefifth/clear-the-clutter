@@ -1,0 +1,53 @@
+{
+  "status": "limited",
+  "task": "During a projected lesson widen the gap, isolate the same middle letter indefinitely, then restore its wide neighbors.",
+  "viewport": "1280x720",
+  "model": "alibaba/qwen3.8-flash",
+  "products": {
+    "clutter": {
+      "kind": "ours",
+      "access": "observed",
+      "trace": "retest.txt",
+      "captures": {
+        "image1": {
+          "state": "first",
+          "file": "retest-first.png",
+          "sha256": "eb49893fd2388550d92eb73b068bae2014bb10fc0f851f7fdf7af5317cb0c9bd"
+        },
+        "image2": {
+          "state": "outcome",
+          "file": "retest-outcome.png",
+          "sha256": "5763dca67efa228423b60259da387602d72f6d3abdfa0bbacd3d8c63b7d69ef9"
+        }
+      },
+      "ratings": {
+        "hierarchy": {
+          "score": 4,
+          "observation": "The large headline 'Keep looking at the blue plus' plus the sub-line state the fixation task, and the outcome screen adds an explicit result line ('The outside letters disappeared. The R stayed in place.') with the active Wide pill and Show-neighbors button, so task and outcome read clearly. Small wrinkle: the blue fixation plus sits far left while the middle letter sits far right, so the visual 'look here' anchor does not line up with the letter being read.",
+          "evidence": "image2"
+        },
+        "craft": {
+          "score": 3,
+          "observation": "Type scale and the bottom control row (segmented spacing, Reset, action button) are tidy and consistent, but the content inside the card is not coherently centered: the fixation plus is at x≈274 while the middle letter is at x≈821 (per the recorded CSS), and 'HRK' is shifted to the right of the card, so the intended center-on-fixation alignment is visibly broken.",
+          "evidence": "image1"
+        },
+        "feedback": {
+          "score": 4,
+          "observation": "State changes are well communicated: the subtitle rewrites to describe what happened, the action button toggles its label and eye icon between Hide neighbors and Show neighbors with a Space-key hint, and the spacing control highlights the active Wide segment. The isolated letter persisting through the ten-second hold makes the indefinite isolation legible; only an explicit 'stays hidden until you restore' cue is missing.",
+          "evidence": "image2"
+        },
+        "task friction": {
+          "score": 5,
+          "observation": "The recorded interaction matches the task with no extra work: three actions (Wide → Hide neighbors → Show neighbors), the middle letter kept the same x throughout, both neighbors were absent during the hold, and wide positions were restored on the final click. No recovery step, no re-aiming, and no unnecessary decisions were required.",
+          "evidence": "browser trace"
+        }
+      }
+    },
+    "cognitive": {
+      "kind": "competitor",
+      "access": "blocked",
+      "trace": "cognitive.txt",
+      "reason": "Automated capture returned HTTP 403. In-app browser interaction recorded separately in cognitive.txt. No portable PNG pair available for scoring."
+    }
+  }
+}

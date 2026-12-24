@@ -1,0 +1,53 @@
+{
+  "status": "limited",
+  "task": "During a projected lesson widen the gap, isolate the same middle letter indefinitely, then restore its wide neighbors.",
+  "viewport": "1280x720",
+  "model": "alibaba/qwen3.8-flash",
+  "products": {
+    "clutter": {
+      "kind": "ours",
+      "access": "observed",
+      "trace": "baseline.txt",
+      "captures": {
+        "image1": {
+          "state": "first",
+          "file": "baseline-first.png",
+          "sha256": "eb49893fd2388550d92eb73b068bae2014bb10fc0f851f7fdf7af5317cb0c9bd"
+        },
+        "image2": {
+          "state": "outcome",
+          "file": "baseline-outcome.png",
+          "sha256": "5763dca67efa228423b60259da387602d72f6d3abdfa0bbacd3d8c63b7d69ef9"
+        }
+      },
+      "ratings": {
+        "hierarchy": {
+          "score": 5,
+          "observation": "The page reads top-down as task instruction ('Keep looking at the blue plus'), a supporting subtitle, the large yellow stage, then controls; in the isolation state the subtitle changes to 'The outside letters disappeared. The R stayed in place.', so both the primary task and the outcome are stated directly and the lone R on the stage is the obvious result.",
+          "evidence": "image2"
+        },
+        "craft": {
+          "score": 5,
+          "observation": "Consistent bold sans-serif type, one rounded stage card with centered content, and an aligned control row (Spacing segmented control with a selected white pill plus Reset on the left, primary action with icon and 'Space' hint chip on the right); the fixation cross and the R hold identical positions across states, and the segmented control's selected state is rendered the same way in both screenshots.",
+          "evidence": "image1"
+        },
+        "feedback": {
+          "score": 5,
+          "observation": "Every state change is surfaced: the subtitle message explains what happened after hiding neighbors, the primary button flips label and icon from 'Hide neighbors' (eye-off) to 'Show neighbors' (eye) indicating the next action, and the spacing pill visibly moves to 'Wide', so the user always knows current state and what to do next.",
+          "evidence": "image2"
+        },
+        "task friction": {
+          "score": 5,
+          "observation": "The trace records exactly three actions — Wide, Hide neighbors, Show neighbors — one per subtask, with the target letter's x fixed at 820.91 across close and wide spacings so no repositioning, extra decisions, or recovery steps were required, and both neighbors remained absent through the full ten-second hold before restoration.",
+          "evidence": "browser trace"
+        }
+      }
+    },
+    "cognitive": {
+      "kind": "competitor",
+      "access": "blocked",
+      "trace": "cognitive.txt",
+      "reason": "Automated capture returned HTTP 403. In-app browser interaction recorded separately in cognitive.txt. No portable PNG pair available for scoring."
+    }
+  }
+}

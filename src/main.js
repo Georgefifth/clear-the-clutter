@@ -30,9 +30,13 @@ function showGroup(visible) {
 }
 
 for (const preset of presets) {
-  preset.addEventListener('click', () => {
+  preset.addEventListener('click', event => {
     setSpacing(preset.dataset.gap)
-    caption.textContent = 'Only the gap changed. Is the middle letter easier to read?'
+    caption.textContent = preset.dataset.gap === 'close'
+      ? 'The letters are close together. Can you still read the middle one?'
+      : 'The middle letter stayed put. Does the gap make a difference?'
+    // Keep the shortcut ready after a presenter uses the pointer.
+    if (event.detail > 0) toggle.focus({ preventScroll: true })
   })
 }
 

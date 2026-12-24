@@ -1,0 +1,30 @@
+{
+  "order": "AB",
+  "model": "alibaba/qwen3.7-plus",
+  "review": {
+    "option1": {
+      "verdict": "PASS",
+      "observations": {
+        "legibility": "Large bold HRK letters at ~72px equivalent on desktop; high contrast against pale yellow card. Subtitle 'Can you read the middle letter without looking away?' is readable at 16\u201318px. Phone: letters scale down but remain legible; heading wraps to three lines without clipping.",
+        "focus_cue": "Blue + symbol is visually distinct, but the heading 'Keep your eyes on the plus' does not reinforce the color \u2014 the word 'plus' is plain black, missing a chance to tie instruction to the fixation target. The target/crosshair logo icon is thematic but less direct than an eye.",
+        "instant_reveal": "Close-state caption 'Two neighbors sit close to the middle letter.' is descriptive but passive. Hidden-state caption 'The neighbors disappeared. The R stayed in place.' clearly communicates the invariant. Wide-state caption 'The neighbors moved apart. The middle letter stayed in place.' is accurate but reads like a report rather than a prompt.",
+        "spacing_control": "Binary Close/Wide toggle \u2014 simple and unambiguous, but skips the intermediate step that would help students feel the gradient of crowding. No Medium state to scaffold the insight.",
+        "desktop_layout": "Three-zone footer (Spacing left, Hide center, Reset right) uses horizontal real estate well. Card is wide and generous. Horizontal rhythm is clean.",
+        "phone_layout": "Card shrinks proportionally; + becomes small but still identifiable. Hide-neighbors button goes full-width below the card. Spacing toggle and Reset share a row beneath \u2014 slightly cramped but functional. Heading wraps acceptably."
+      }
+    },
+    "option2": {
+      "verdict": "PASS",
+      "observations": {
+        "legibility": "Same letter sizing and contrast as Option 1. Added horizontal rule under the header creates a clearer content boundary. Phone: heading 'Keep looking at the blue plus' wraps to three lines; 'blue plus' stays colored, preserving the cue even when wrapped.",
+        "focus_cue": "Strongest element of this variant \u2014 'blue plus' in the heading is rendered in the same blue as the + symbol, creating an immediate visual-textual link. Subtitle 'without moving your eyes' is more precise than 'without looking away' for a fixation task. Eye icon in the logo reinforces the fixation concept directly.",
+        "instant_reveal": "Close state has no caption below the card (cleaner, less clutter before interaction). Wide-state caption 'Only the gap changed. Is the middle letter easier to read?' is a direct pedagogical prompt that invites reflection \u2014 superior to Option 1's declarative style. Hidden-state caption 'The outside letters disappeared. The R stayed in place.' matches Option 1's clarity.",
+        "spacing_control": "Three-way Close / Medium / Wide toggle gives students a graduated experience of crowding release. Medium acts as a scaffold between the two extremes, making the 'aha' moment more likely. Reset sits inline with the spacing control for efficient access.",
+        "desktop_layout": "Two-zone footer (Spacing+Reset left, Hide right) is cleaner than Option 1's three-zone spread. The horizontal rule under the header separates navigation from lesson content. Card proportions match Option 1.",
+        "phone_layout": "Hide-neighbors button full-width below card, spacing toggle below that, Reset on its own row \u2014 more vertical stacking than Option 1 but each control gets its own clear target area. The colored 'blue plus' text remains effective when the heading wraps."
+      }
+    },
+    "winner": 2,
+    "reason": "Option 2 wins on three decisive criteria for a classroom projection context: (1) the colored 'blue plus' text in the heading creates an instant visual-textual link to the fixation target that Option 1 lacks, reducing the teacher's verbal load; (2) the three-way Close/Medium/Wide spacing control scaffolds the crowding insight progressively rather than jumping binary, which matters when students are experiencing the effect for the first time; (3) the wide-state caption 'Only the gap changed. Is the middle letter easier to read?' is a reflective prompt that drives the lesson's key question, whereas Option 1's equivalent caption is merely descriptive. Both variants pass on legibility, keyboard support, and phone adaptability, but Option 2's focus cue and pedagogical captions make it the stronger teaching instrument."
+  }
+}

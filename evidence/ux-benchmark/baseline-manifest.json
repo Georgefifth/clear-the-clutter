@@ -1,0 +1,9 @@
+{
+  "task": "During a projected lesson widen the gap, isolate the same middle letter indefinitely, then restore its wide neighbors.",
+  "viewport": "1280x720",
+  "builder_model": "Codex",
+  "products": [
+    {"id":"clutter","kind":"ours","access":"observed","trace":"baseline.txt","screens":{"first":"baseline-first.png","outcome":"baseline-outcome.png"}},
+    {"id":"cognitive","kind":"competitor","access":"blocked","trace":"cognitive.txt","reason":"Automated capture returned HTTP 403. In-app browser interaction recorded separately in cognitive.txt. No portable PNG pair available for scoring."}
+  ]
+}

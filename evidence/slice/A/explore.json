@@ -1,0 +1,264 @@
+{
+  "url": "http://localhost:5292",
+  "seed": 42,
+  "steps_per_viewport": 20,
+  "checked_at": "2026-12-24T15:52:54.664Z",
+  "viewports": [
+    {
+      "viewport": "desktop",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Wide"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Reset"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors Space"
+        },
+        {
+          "step": 5,
+          "action": "click",
+          "targetIdx": 5,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 6,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors Space"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Reset"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 9,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Reset"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 5,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:Close"
+        },
+        {
+          "step": 14,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors Space"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 16,
+          "action": "dblclick",
+          "targetIdx": 3,
+          "label": "button:Wide"
+        },
+        {
+          "step": 17,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors Space"
+        },
+        {
+          "step": 18,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Close"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors Space"
+        },
+        {
+          "step": 20,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:The science"
+        }
+      ]
+    },
+    {
+      "viewport": "mobile",
+      "steps_executed": 20,
+      "violation": null,
+      "trace": [
+        {
+          "step": 1,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Close"
+        },
+        {
+          "step": 2,
+          "action": "click",
+          "targetIdx": 1,
+          "label": "button:Hide neighbors"
+        },
+        {
+          "step": 3,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 4,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Reset"
+        },
+        {
+          "step": 5,
+          "action": "dblclick",
+          "targetIdx": 2,
+          "label": "button:Reset"
+        },
+        {
+          "step": 6,
+          "action": "dblclick",
+          "targetIdx": 1,
+          "label": "button:Show neighbors"
+        },
+        {
+          "step": 7,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 8,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Reset"
+        },
+        {
+          "step": 9,
+          "action": "dblclick",
+          "targetIdx": 3,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 10,
+          "action": "reload",
+          "label": "page.reload()"
+        },
+        {
+          "step": 11,
+          "action": "click",
+          "targetIdx": 4,
+          "label": "button:Reset"
+        },
+        {
+          "step": 12,
+          "action": "dblclick",
+          "targetIdx": 4,
+          "label": "button:Reset"
+        },
+        {
+          "step": 13,
+          "action": "dblclick",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 14,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Close"
+        },
+        {
+          "step": 15,
+          "action": "click",
+          "targetIdx": 3,
+          "label": "button:Wide"
+        },
+        {
+          "step": 16,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        },
+        {
+          "step": 17,
+          "action": "dblclick",
+          "targetIdx": 5,
+          "label": "button:Close explanation"
+        },
+        {
+          "step": 18,
+          "action": "dblclick",
+          "targetIdx": 3,
+          "label": "button:Wide"
+        },
+        {
+          "step": 19,
+          "action": "click",
+          "targetIdx": 2,
+          "label": "button:Close"
+        },
+        {
+          "step": 20,
+          "action": "click",
+          "targetIdx": 0,
+          "label": "button:The science"
+        }
+      ]
+    }
+  ],
+  "status": "ok",
+  "reproduced": null,
+  "flaky_warning": false,
+  "replay_command": "node scripts/browser/explore.mjs \"http://localhost:5292\" --seed 42 --steps 20 --out \"/tmp/neuroquest-c2/evidence/explore\""
+}

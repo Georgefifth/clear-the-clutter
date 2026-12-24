@@ -1,0 +1,38 @@
+{
+  "order": "BA",
+  "model": "alibaba/qwen3.7-plus",
+  "review": {
+    "option1": {
+      "verdict": "PASS",
+      "observations": {
+        "legibility": "Large, bold letters (HRK) render clearly at both desktop and phone scales. The yellow card provides strong contrast against the dark text. From a classroom projection distance, the letterforms remain distinct.",
+        "focus_cue": "Strong. The headline 'Keep looking at the blue plus' highlights 'blue plus' in the same blue as the fixation cross. This creates a direct visual link between the instruction text and the target, helping students instantly identify where to look.",
+        "instant_reveal": "The 'Hide neighbors' button is prominent with a clear icon and Space key hint. On phone isolated state, the feedback text 'The outside letters disappeared. The R stayed in place.' is concise and informative.",
+        "spacing_control": "Three options (Close / Medium / Wide) provide granular control. The segmented control is clearly visible and the active state is highlighted. This allows teachers to demonstrate incremental changes.",
+        "desktop_first_state": "Wide horizontal layout uses the full card width effectively. The plus and HRK are well-separated, making the crowding effect immediately visible. The headline's color emphasis draws attention to the fixation point.",
+        "desktop_isolated_state": "Not shown for Option 1, but the phone isolated state demonstrates the concept clearly.",
+        "desktop_wide_state": "Excellent pedagogical prompt: 'Only the gap changed. Is the middle letter easier to read?' This question engages students and encourages reflection. The letters H, R, K are spread across the full card width, making the spacing change dramatic and clear.",
+        "phone_first_state": "Layout adapts well. The headline wraps naturally. The card maintains its proportions. The 'Hide neighbors' button moves below the card for easy thumb access.",
+        "phone_isolated_state": "Clear feedback text. The single 'R' is centered and prominent. The button changes to 'Show neighbors' with an eye icon, indicating the toggle state.",
+        "phone_wide_state": "Not shown for Option 1 phone, but the desktop wide state demonstrates the concept."
+      }
+    },
+    "option2": {
+      "verdict": "PASS",
+      "observations": {
+        "legibility": "Large, bold letters render clearly. The yellow card provides good contrast. Letterforms are distinct at both desktop and phone scales.",
+        "focus_cue": "Weaker than Option 1. The headline 'Keep your eyes on the plus' does not highlight 'plus' in blue, missing an opportunity to create a visual link between the instruction and the fixation cross. Students must infer the connection.",
+        "instant_reveal": "The 'Hide neighbors' button is prominent with icon and Space key hint. On phone, the button is full-width, which is good for touch targets.",
+        "spacing_control": "Only two options (Close / Wide) limit granularity. Teachers cannot demonstrate a medium spacing state, which reduces the ability to show incremental improvement.",
+        "desktop_first_state": "Good layout. The descriptive text 'Two neighbors sit close to the middle letter.' below the card is helpful context that Option 1 lacks in the close state. However, the headline lacks color emphasis.",
+        "desktop_isolated_state": "Not shown for Option 2 desktop, but the phone isolated state demonstrates the concept.",
+        "desktop_wide_state": "Descriptive text 'The neighbors moved apart. The middle letter stayed in place.' is informative but less engaging than Option 1's question format. The letters are well-spread across the card.",
+        "phone_first_state": "Layout adapts well. The full-width 'Hide neighbors' button is easy to tap. The descriptive text below the card provides context.",
+        "phone_isolated_state": "Clear feedback: 'The neighbors disappeared. The R stayed in place.' The single 'R' is prominent. The 'Show neighbors' button indicates toggle state clearly.",
+        "phone_wide_state": "Not shown for Option 2 phone."
+      }
+    },
+    "winner": 1,
+    "reason": "Option 1 wins on three key criteria for a classroom projected lesson: (1) Stronger focus cue \u2014 the blue 'blue plus' text in the headline creates an immediate visual link to the blue fixation cross, helping students quickly identify where to look from a distance. (2) More granular spacing control \u2014 three options (Close/Medium/Wide) allow teachers to demonstrate incremental changes rather than a binary jump. (3) More engaging pedagogy \u2014 the wide state asks 'Is the middle letter easier to read?' which prompts student reflection, whereas Option 2's descriptive text is passive. Option 2's strength is the contextual text below the card in the close state ('Two neighbors sit close to the middle letter.'), but this is outweighed by Option 1's superior focus cue and spacing granularity."
+  }
+}

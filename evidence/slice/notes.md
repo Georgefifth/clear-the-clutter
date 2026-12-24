@@ -1,0 +1,9 @@
+# Classroom slice
+
+Selected the B build after swapped-order review. Compare [laptop](B/1366-first.png), [phone](B/390-first.png), [isolated letter](B/390-alone.png), [projected wide spacing](B/1920-wide.png), [restored group](B/1280-restored.png) and [reading mode](reading.png). The first five captures predate the caption and focus refinements.
+
+All controls update the local lesson directly. The stimulus uses live text, with no remote service, student data or simulated measurement. The task in ../ux-benchmark/retest.txt uses a question from the reviewed representative case. Selecting Wide moves H and K outward. The instructor can hold R alone for discussion and restore both positions. A prepared slide pair also allows toggling but would need another layout for each spacing choice. Cognitive Train's response step replaced the target on the tested path. The benchmark runner could not save its external screenshots, so the scored comparison covers our app only.
+
+Three limits remain. Fixation is voluntary. Device size and seating distance affect the experience. Repetition makes remembering R possible. A future version could let the instructor rotate target sets between demonstrations while preserving each individual comparison.
+
+The two benchmark PNG pairs have identical file hashes. Ratings varied despite identical images, so the retest provides no evidence for improved aesthetics. The difference is in the pointer-to-keyboard transition checked by geometry.cjs. The visual critique suggested centering the letters and reducing empty space. The off-center arrangement is the independent variable's reference frame. The measured phone field is already taller than the suggested minimum and the blue phrase fits on one line. Preserve the controls and positions. Reading mode hides the exercise to prevent interference.
