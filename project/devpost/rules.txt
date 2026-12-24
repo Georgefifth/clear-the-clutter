@@ -1,0 +1,13 @@
+NeuroQuest 2026 official Rules
+Source: https://neuro-quest.devpost.com/rules
+Read in the browser on 2026-12-24. The following notes paraphrase the event rules.
+
+Dates: Devpost's official competition schedule governs. The header shows December 27, 2026 at 04:00 GMT+8.
+
+Eligibility: High-school and university students worldwide can enter subject to eligibility restrictions. Entrants under 18 need parent or guardian permission. A participant can enter alone or in a team with at most four members. Entry is free. Previous programming or neuroscience experience is optional. The overview further lists a minimum age of 13, student-only entry, exclusion of companies and professional organizations, and Devpost's standard country/territory exceptions.
+
+Project and submission: The project must relate to neuroscience or the nervous system. Original work must be developed during the competition period. Credit all external resources. AI tools may be used with disclosure. The organizer prohibits fabricated research, plagiarism and misleading scientific claims. Hazardous experiments, unauthorized human or animal testing, and unsafe medical interventions are prohibited. The English submission must be completed on Devpost before the deadline.
+
+Judging: Scientific Accuracy (30%) concerns correct understanding and application of neuroscience concepts. Innovation and Creativity (25%) concerns originality. Potential Impact (20%) concerns scientific, educational or social value. Execution and Quality (15%) concerns thoroughness and quality. Presentation (10%) concerns clear, effective communication.
+
+Conduct and IP: Participants are expected to be respectful, inclusive and professional. Harassment, discrimination, cheating and scientific misconduct are prohibited. The organizer may disqualify entries that violate competition rules or ethical research standards. Entrants retain ownership of original projects and grant the organizer permission to showcase entries for event education and promotion.

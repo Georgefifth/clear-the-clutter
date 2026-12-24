@@ -1,11 +1,9 @@
 {
-  "hackathon_name": "neuroquest",
+  "hackathon_name": "NeuroQuest - Exploring the Science of the Mind",
   "devpost_url": "https://neuro-quest.devpost.com/",
-  "deadline_iso": "",
+  "deadline_iso": "2026-12-27T04:00:00+08:00",
   "video_max_seconds": 180,
-  "required_paths": [
-    "LICENSE"
-  ],
+  "required_paths": [],
   "sponsor_tech": [],
   "processes_user_input": false,
   "review_profile": "vultr",

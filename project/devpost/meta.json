@@ -1,0 +1,32 @@
+{
+  "url": "https://neuro-quest.devpost.com/",
+  "fetched": {},
+  "missing": [
+    {
+      "page": "overview",
+      "url": "https://neuro-quest.devpost.com/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "page": "rules",
+      "url": "https://neuro-quest.devpost.com/rules",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "page": "resources",
+      "url": "https://neuro-quest.devpost.com/resources",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "page": "updates",
+      "url": "https://neuro-quest.devpost.com/updates",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "browser_verified": [
+    "overview",
+    "rules",
+    "updates"
+  ],
+  "local_files": "Paraphrased public browser evidence; resources file records the navigation observation."
+}

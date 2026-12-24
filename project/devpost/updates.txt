@@ -1,0 +1,6 @@
+Source: https://neuro-quest.devpost.com/updates/48135-3-days-left-submit-your-neuroquest-project
+Read in the browser on 2026-12-24. Paraphrased intake notes.
+
+The organizer confirms submissions close at noon Pacific time on December 26. Drafts do not enter judging until submitted. Submitted entries can be edited before the deadline. List everyone who worked on the entry as a Devpost team member before closing. Submit a title, scientific background and method, project material and references.
+
+CodeCrafters is optional for eligible winners and asks for a GitHub username after results. Formaloo requires an eligible adult account holder. The separate ArgosX prize requires leaderboard opt-in and a Pro scan started by closing. Scans typically take 60–90 minutes and count separately from regular judging. Fulminare's optional offer has no effect on judging. All sponsor benefits are non-cash.

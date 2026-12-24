@@ -1,0 +1,1 @@
+No Resources tab was listed in the public Devpost navigation on 2026-12-24. The direct /resources request returned HTTP 403. Relevant resource and sponsor details are summarized from the public overview and organizer update in this directory.

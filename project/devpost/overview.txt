@@ -1,0 +1,11 @@
+NeuroQuest 2026: Exploring the Science of the Mind
+Source: https://neuro-quest.devpost.com/
+Read in the browser on 2026-12-24. Paraphrased intake notes.
+
+Host: GlobalInnovationLeague. Online public student event. Deadline December 27, 2026 at 04:00 GMT+8. Ages 13+, students only, professional organizations and companies excluded, worldwide subject to Devpost's standard exclusions. Listed judge: Ivan Ly. AI-assisted scoring supports the judging process and people determine the winners.
+
+The theme is exploring brain function and the human nervous system. Suggested areas include neuron and synapse biology, cognition (learning, attention, memory and decision-making), neurological disorders, behavior and the brain, computational neural models, and the relationship between AI and biological intelligence.
+
+Original projects may use formats including research proposals, neural simulations, educational websites and apps, brain models, data visualizations, neuroscience presentations, computational work or proposed neurological healthcare innovations. Submit a project title, a description explaining scientific background, motivation, method and findings or proposed solution, tangible project material such as a prototype, simulation, paper, presentation or demonstration, all literature/data/external-resource references, and a publicly accessible project link where applicable.
+
+Main awards: Grand Prize, Second, Third, Excellence in Neuroscience Research, Neurobiology Innovation Champion, and the Formaloo Award. The top three include CodeCrafters VIP per eligible member (24, 12 and 6 months respectively); the two neuroscience awards provide public recognition. Formaloo provides one team a non-cash platform credit of $500 valid for one year, awarded to the highest-ranked project with an eligible adult account owner. The ArgosX Most Secure Build side prize is based on a separate optional leaderboard. The overview links to the sponsor team page and leaderboard and says a Pro scan must begin before submissions close. Fulminare provides a separate optional participant benefit. Sponsor tools are optional for the main judging.
