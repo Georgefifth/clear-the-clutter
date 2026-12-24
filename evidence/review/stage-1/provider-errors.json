@@ -1,0 +1,22 @@
+{
+  "stage": 1,
+  "checks": [
+    {
+      "command": "scripts/smoke_review_models.py",
+      "models": [
+        "vultr/qwen3.8-flash-next",
+        "vultr/mimo-v2.6-flash",
+        "respan/gemini-3.5-flash-lite",
+        "opencode/nemotron-3.5-super-vl-free"
+      ],
+      "result": "OpenCode returned error events; no model was verified for vision."
+    },
+    {
+      "command": "opencode run",
+      "model": "respan/claude-haiku-5.5",
+      "error_type": "provider.auth",
+      "http_status": 401,
+      "action": "Stopped retries on the provider and requested the Stage 1 text review from a separate Codex evaluator."
+    }
+  ]
+}
