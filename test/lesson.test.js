@@ -1,0 +1,62 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { chromium } from 'playwright'
+import { createServer } from 'vite'
+
+test('classroom comparison', async t => {
+  const server = await createServer({ server: { host: '127.0.0.1', port: 0 } })
+  await server.listen()
+  t.after(() => server.close())
+  const browser = await chromium.launch()
+  t.after(() => browser.close())
+
+  await Promise.all([{ width: 1366, height: 625 }, { width: 390, height: 760 }].map(async viewport => {
+    const page = await browser.newPage({ viewport })
+    const errors = []
+    page.on('pageerror', error => errors.push(error))
+    await page.goto(server.resolvedUrls.local[0])
+    await page.evaluate(() => document.fonts.ready)
+    const button = name => page.getByRole('button', { name, exact: true })
+    const position = selector => page.locator(selector).boundingBox()
+    const scene = () => page.locator('.field span').evaluateAll(nodes => nodes.map(node => {
+      const { font, color } = getComputedStyle(node)
+      return { ...node.getBoundingClientRect().toJSON(), font, color }
+    }))
+    const initial = await scene()
+    const action = await position('#toggle')
+    assert(action.y + action.height <= viewport.height)
+    assert(initial.every(box => box.x >= 0 && box.right < viewport.width && box.bottom < viewport.height))
+    await page.keyboard.down('Space')
+    await page.keyboard.down('Space')
+    await page.keyboard.up('Space')
+    assert.equal(await page.locator('.neighbor:visible').count(), 0)
+    await page.keyboard.press('Space')
+    assert.equal(await page.locator('.neighbor:visible').count(), 2)
+    assert.equal(await page.evaluate(() => window.scrollY), 0)
+    await button('Wide').click()
+    const wide = await scene()
+    assert.deepEqual(wide[0], initial[0])
+    assert.deepEqual(wide[2], initial[2])
+    assert(wide[1].x < initial[1].x && wide[3].x > initial[3].x)
+    const field = await position('.field')
+    assert(wide[3].right < field.x + field.width)
+    await button('Hide neighbors').click()
+    assert.match(await page.getByRole('status').innerText(), /disappeared/)
+    assert(await button('Wide').isDisabled())
+    await new Promise(resolve => setTimeout(resolve, 10000))
+    assert.equal(await page.locator('.neighbor:visible').count(), 0)
+    assert.deepEqual(await scene(), wide)
+    await button('Show neighbors').click()
+    assert.deepEqual(await scene(), wide)
+    await button('The science').click()
+    assert(await page.getByRole('dialog').isVisible())
+    await page.keyboard.press('Escape')
+    assert(await button('The science').evaluate(node => node === document.activeElement))
+    assert.deepEqual(await scene(), wide)
+    await button('Hide neighbors').click()
+    await button('Reset').click()
+    assert.deepEqual(await scene(), initial)
+    assert.equal(await page.locator('.neighbor:visible').count(), 2)
+    assert.deepEqual(errors, [])
+  }))
+})

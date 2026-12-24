@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Clear the Clutter · Visual crowding</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><i data-lucide="eye"></i> Clear the Clutter</div>
+      <button id="science"><i data-lucide="book-open"></i>The science</button>
+    </header>
+    <main>
+      <h1>Keep looking at the <span>blue plus</span></h1>
+      <p role="status">Can you read the middle letter without moving your eyes?</p>
+      <div class="field" role="img" aria-label="A blue plus on the left and the letters H R K on the right">
+        <span id="fixation">+</span>
+        <span class="neighbor" id="left">H</span>
+        <span id="target">R</span>
+        <span class="neighbor" id="right">K</span>
+      </div>
+      <div class="controls">
+        <button id="toggle" aria-keyshortcuts="Space">
+          <i data-lucide="eye-off"></i><span>Hide neighbors</span><kbd aria-hidden="true">Space</kbd>
+        </button>
+        <div class="spacing" role="group" aria-labelledby="spacing-label">
+          <span id="spacing-label">Spacing</span>
+          <div class="choices">
+            <button aria-pressed="true" data-gap="close">Close</button>
+            <button aria-pressed="false" data-gap="medium">Medium</button>
+            <button aria-pressed="false" data-gap="wide">Wide</button>
+          </div>
+        </div>
+        <button id="reset"><i data-lucide="rotate-ccw"></i>Reset</button>
+      </div>
+    </main>
+    <dialog aria-labelledby="title" closedby="any">
+      <form method="dialog"><button autofocus aria-label="Close explanation"><i data-lucide="x"></i></button></form>
+      <h2 id="title">Visual crowding</h2>
+      <p>When you look at the plus, the letters fall in your peripheral vision. You may see all three shapes but struggle to tell which features belong to the middle letter. This is called visual crowding.</p>
+      <p>Hiding the outside letters or moving them farther apart can make the same R easier to recognize.</p>
+      <p>You might see no difference. Where you look, your distance from the screen and the size of the display all matter. This demonstration gives no individual score.</p>
+      <h3>Further reading</h3>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2772078/" target="_blank" rel="noopener">Pelli &amp; Tillman on crowding <i data-lucide="arrow-up-right"></i></a>
+      <a href="https://www.jove.com/schools/v/10280/peripheral-vision-and-letter-crowding" target="_blank" rel="noopener">JoVE classroom experiment <i data-lucide="arrow-up-right"></i></a>
+    </dialog>
+  </body>
+</html>
