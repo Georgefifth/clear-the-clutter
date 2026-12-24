@@ -1,0 +1,1 @@
+Covering part of a laptop screen leaves the class projection unchanged. Keep looking at the plus and press Space. The outside letters disappear for everyone while the middle letter stays fixed. Bring them back and move them farther apart to explore visual crowding.

@@ -9,15 +9,17 @@
   "review_profile": "vultr",
   "idea_selection": "evidence-first",
   "slice_candidates": 2,
-  "quality_commands": [],
+  "quality_commands": [
+    "npm run lint"
+  ],
   "fix_commands": {
     "js": [],
     "rust": []
   },
   "app_dir": ".",
-  "install": "npm install",
+  "install": "npm ci",
   "build": "npm run build",
-  "test": "",
+  "test": "npm test",
   "start": "npm run dev",
   "local_url": "http://localhost:5173",
   "live_url": "",

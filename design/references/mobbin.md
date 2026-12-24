@@ -7,3 +7,8 @@ Reviewed 2026-12-24 through the Mobbin MCP. Use these as interaction references 
 - [Brilliant course catalog](https://mobbin.com/screens/4c4267e5-11b9-42e4-8d5d-85f31a207901) illustrates browsing across many lessons. A single visual demonstration can open directly on its stimulus.
 
 Use original letter stimuli and layout for the product. Letter glyphs and fixation geometry are the experimental teaching material. A text explanation should communicate the controlled change for readers who cannot see the effect. Stage 2 can adapt the focus and whitespace from the owner's taste references.
+
+## Follow-up for the projection workflow
+
+- [Brilliant lesson start](https://mobbin.com/screens/4a6524c8-9627-40df-84ad-e3857ec4316f?utm_source=chatgpt&utm_medium=ai-assistant&utm_source_platform=mcp) gives one action strong color and keeps it within reach. Apply that hierarchy to the reversible comparison. Skip the course map.
+- [Duolingo lesson tip](https://mobbin.com/screens/625dce70-032b-449f-857c-c20396e6d76d?utm_source=chatgpt&utm_medium=ai-assistant&utm_source_platform=mcp) separates explanation from the surrounding navigation with a tinted reading surface. Place the science in a secondary panel so it stays out of peripheral vision during the demonstration.

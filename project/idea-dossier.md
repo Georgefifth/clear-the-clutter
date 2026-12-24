@@ -32,3 +32,7 @@ Deadline December 27 04:00 GMT+8. As of December 24 23:39 GMT+8, about 52 hours 
 - Feasibility: Use a small static DOM/CSS stimulus and local interaction state. Validate target bounds, contrast, glyph, fixation position, keyboard focus and available spacing at two viewports. Use a labelled explanatory comparison if the effect is weak on small screens. The device and gaze are unmeasured; model no individual threshold, angle or expected result.
 - Rubric fit: A controlled visual demonstration grounded in [Bouma's primary paper](https://pubmed.ncbi.nlm.nih.gov/5437004/) and [Whitney and Levi's review](https://pubmed.ncbi.nlm.nih.gov/21420894/). Keep interpretation at recognition in clutter and distinguish it from reduced acuity. No human research, clinical claims or telemetry.
 - Kill criterion: Drop the live illusion as the hook if the widest supported layout cannot fit a stable fixation mark and clearly separated close and wide flanker positions, or if the first interaction changes target position, size or contrast. Do not claim classroom uptake or learning gains without evidence.
+
+## Updated classroom occasion
+
+The instructor is projecting or screen-sharing a lesson, where a hand placed on a laptop cannot mask the shared image. The [comparison audit](../evidence/classroom/comparison.md) tests an indefinite reveal with the same target, reversible from a keyboard. Prepared slides remain competitive. The proposed advantage is removing slide preparation and allowing a follow-up spacing change.
